@@ -51,6 +51,9 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.3" date="2026-12-15">
+      <url>http://www.littlesvr.ca/asunder/releases/ChangeLog</url>
+    </release>
     <release version="3.0.2" date="2026-02-06">
       <url>http://www.littlesvr.ca/asunder/releases/ChangeLog</url>
     </release>
